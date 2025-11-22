@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environment (if you have one)
+venv/
+env/
+
+# Large Data Files (GitHub has a 100MB limit)
+# It is best practice not to commit large CSVs
+train.csv
+test.csv
+
+# Binary Model Files (unless you use Git LFS)
+*.pkl
+Model_XGBoost.pkl
